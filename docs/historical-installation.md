@@ -1,0 +1,3 @@
+# Historical installation record
+
+A September 18, 2026 owner-provided system report recorded a ThinkPad X1 Carbon Gen 10 running native BlackArch Linux with XFCE, UEFI, an encrypted NVMe root partition, ext4 and Linux Hardened. The original complete installer transcript was not recovered. These observations establish a historical working configuration, not the exact installation sequence. A separate September 23 record described different disk identifiers and a standard kernel; it is not merged into the ThinkPad baseline without further evidence. No unique device identifiers or private configuration are published.
