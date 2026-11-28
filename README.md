@@ -1,3 +1,5 @@
+![BLACKARCH OPS | BlackArch Installation Guide](file_00000000674881f5bdb2daeab6e9f347.png)
+
 <h1 align="center">BlackArch Installation Guide</h1>
 
 <p align="center"><strong>BLACKARCH OPS | Research &amp; Investigation</strong></p>
