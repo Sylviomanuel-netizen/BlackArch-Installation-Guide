@@ -42,6 +42,6 @@ The complete original installation transcript is unavailable. No fresh installat
 
 ## BLACKARCH OPS portfolio
 
-[Main profile](https://github.com/Sylviomanuel-netizen) · [Dotfiles](https://github.com/Sylviomanuel-netizen/BlackArch-OPS-Dotfiles) · [BlackArch Android](https://github.com/Sylviomanuel-netizen/BlackArch-Android) · [Whonix](https://github.com/Sylviomanuel-netizen/Whonix-Installation-Guide)
+[Main profile](https://github.com/Sylviomanuel-netizen) · [BlackArch-Android](https://github.com/Sylviomanuel-netizen/BlackArch-Android) · [RestlessOS-Moto-G-2025](https://github.com/Sylviomanuel-netizen/RestlessOS-Moto-G-2025) · [BlackArch-OPS-Dotfiles](https://github.com/Sylviomanuel-netizen/BlackArch-OPS-Dotfiles) · [GrapheneOS-Installation-Guide](https://github.com/Sylviomanuel-netizen/GrapheneOS-Installation-Guide) · [GrapheneOS-Privacy-Guide](https://github.com/Sylviomanuel-netizen/GrapheneOS-Privacy-Guide.) · [Whonix-Installation-Guide](https://github.com/Sylviomanuel-netizen/Whonix-Installation-Guide)
 
 Independent educational project, not affiliated with BlackArch or Arch Linux.
