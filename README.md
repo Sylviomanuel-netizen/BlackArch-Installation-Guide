@@ -22,7 +22,7 @@ Independent native BlackArch Linux installation documentation, based on historic
 ## Historical reference workstation
 
 | Component | Recorded configuration |
-| --- | --- |
+|:---| --- |
 | Device | ThinkPad X1 Carbon Gen 10 |
 | Boot | UEFI |
 | Storage | NVMe, LUKS encrypted root, ext4 |
